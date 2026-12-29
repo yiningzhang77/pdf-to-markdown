@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.pdf
+*.PDF
+output/
+outputs/
+.pdf2md-*/
